@@ -4,8 +4,7 @@ This wiki will go dive in detail on the structure of the website including how t
 
 ## Getting Started
 
-- [Setting Up the Server]()
-- [Creating the First User]()
+- [Setting Up the Server](user/server_setup.md)
 - [Creating and Editing Pages]()
 - [Audit Log]()
 - [Settings]()
